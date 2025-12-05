@@ -1,0 +1,148 @@
+
+[
+  {
+    "id": "1",
+    "title": "Module 1: 8085 and 8086 Microprocessors",
+    "description": "This module introduces the evolution of microprocessors, starting with the basic architecture of the 8085 and then moving to an in-depth study of the 8086 microprocessor. It covers the 8086's architecture, signals, memory organization, operating modes (Minimum and Maximum), and system timing. [3, 9]",
+    "children": [
+      {
+        "id": "1.1",
+        "title": "Introduction to 8085 Microprocessor",
+        "description": "Provides a foundational overview of the 8-bit 8085 microprocessor. The focus is on its basic architecture to understand the fundamental components of a microprocessor before advancing to the 8086. [3, 9]",
+        "children": [
+          {
+            "id": "1.1.1",
+            "title": "8085 Basic Architecture",
+            "description": "A study of the core components of the 8085, including the Arithmetic Logic Unit (ALU), general-purpose registers, flag register, program counter, stack pointer, and the control and timing unit. This provides a base for comparing and understanding the more complex 8086 architecture.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1.2",
+        "title": "8086 Microprocessor Architecture",
+        "description": "Delves into the advanced 16-bit architecture of the 8086. A key feature is its use of two separate processing units, the Bus Interface Unit (BIU) and the Execution Unit (EU), which enables pipelining to improve performance. [5, 11]",
+        "children": [
+          {
+            "id": "1.2.1",
+            "title": "Bus Interface Unit (BIU)",
+            "description": "Responsible for managing the interface to the external system bus. Its primary functions include fetching instructions from memory, reading data from and writing data to memory and I/O ports, and generating the 20-bit physical address. It contains the instruction pre-fetch queue, segment registers, and the instruction pointer. [11]",
+            "children": []
+          },
+          {
+            "id": "1.2.2",
+            "title": "Execution Unit (EU)",
+            "description": "Responsible for decoding and executing the instructions fetched by the BIU. It contains the Arithmetic Logic Unit (ALU), general-purpose registers, index registers, and the flag register. It receives instructions from the BIU's queue and processes them. [11]",
+            "children": []
+          },
+          {
+            "id": "1.2.3",
+            "title": "Pipelining",
+            "description": "Explores the concept of pipelining in the 8086, where the BIU fetches the next instructions while the EU is executing the current one. This overlapping of fetch and execute cycles significantly increases the processor's throughput. [13]",
+            "children": []
+          },
+          {
+            "id": "1.2.4",
+            "title": "Register Organization",
+            "description": "A detailed look at the fourteen 16-bit registers within the 8086, which are categorized into general-purpose, pointer, index, and segment registers. [13, 16]",
+            "children": [
+              {
+                "id": "1.2.4.1",
+                "title": "General Purpose Registers",
+                "description": "Covers the four 16-bit general-purpose registers: AX (Accumulator), BX (Base), CX (Count), and DX (Data). Each can be split into two 8-bit registers (e.g., AH and AL).",
+                "children": []
+              },
+              {
+                "id": "1.2.4.2",
+                "title": "Pointer and Index Registers",
+                "description": "Explains the functions of SP (Stack Pointer), BP (Base Pointer), SI (Source Index), and DI (Destination Index), which are primarily used for memory addressing, particularly in stack and string operations.",
+                "children": []
+              },
+              {
+                "id": "1.2.4.3",
+                "title": "Segment Registers",
+                "description": "Details the four segment registers: CS (Code Segment), DS (Data Segment), SS (Stack Segment), and ES (Extra Segment). These registers hold the base addresses for their respective 64KB memory segments. [12]",
+                "children": []
+              },
+              {
+                "id": "1.2.4.4",
+                "title": "Flag Register (Program Status Word)",
+                "description": "Describes the 16-bit flag register, which is divided into status flags that reflect the result of the last arithmetic or logical operation and control flags that direct the processor's operations. [12]",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1.3",
+        "title": "8086 Physical Memory Organization",
+        "description": "Focuses on how the 8086 addresses its 1MB memory space through a segmented memory scheme. This section explains how a 20-bit physical address is generated from a 16-bit segment address and a 16-bit offset address. [3, 12]",
+        "children": [
+          {
+            "id": "1.3.1",
+            "title": "Memory Segmentation",
+            "description": "The concept of dividing the 1MB memory into 16 overlapping logical segments, each of 64KB. This allows for dynamic memory management and supports program and data relocation. [11, 12]",
+            "children": []
+          },
+          {
+            "id": "1.3.2",
+            "title": "Physical Address Calculation",
+            "description": "The process of calculating a 20-bit physical address by shifting the segment register value four bits to the left (multiplying by 10H) and adding the offset value. This is a crucial concept for understanding memory access in 8086.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1.4",
+        "title": "8086 Operating Modes and Signals",
+        "description": "Covers the two main operating modes of the 8086, determined by the state of the MN/MX pin. Each mode dictates how the control signals for the system bus are generated. [4, 6, 7]",
+        "children": [
+          {
+            "id": "1.4.1",
+            "title": "Minimum Mode",
+            "description": "Used for single-processor systems where the 8086 (with MN/MX pin set to logic 1) generates all the necessary bus control signals itself, such as M/IO, RD, WR, and ALE. This results in a simpler and more cost-effective system design. [4, 6]",
+            "children": []
+          },
+          {
+            "id": "1.4.2",
+            "title": "Maximum Mode",
+            "description": "Designed for multiprocessor systems, this mode is enabled by grounding the MN/MX pin. In this configuration, the 8086 outputs status signals (S2, S1, S0) which an external 8288 bus controller uses to generate the system bus control signals. This allows for the use of coprocessors. [4, 6, 8]",
+            "children": []
+          },
+          {
+            "id": "1.4.3",
+            "title": "System Timings",
+            "description": "Examines the timing diagrams for memory read and write cycles in both minimum and maximum modes. This involves understanding the sequence of signals across different clock states (T1, T2, T3, T4) to perform a bus operation. [8, 10]",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1.5",
+        "title": "Comparison of 8086 and 8088",
+        "description": "Highlights the main differences between the 8086 and its cost-effective variant, the 8088, which was famously used in the original IBM PC. [3]",
+        "children": [
+          {
+            "id": "1.5.1",
+            "title": "Data Bus Width",
+            "description": "The 8086 has a 16-bit external data bus, allowing it to transfer 16 bits of data at once, whereas the 8088 has an 8-bit external data bus, requiring two bus cycles to transfer 16 bits.",
+            "children": []
+          },
+          {
+            "id": "1.5.2",
+            "title": "Instruction Queue",
+            "description": "The 8086 has a 6-byte instruction pre-fetch queue, while the 8088 has a 4-byte queue, a difference dictated by their respective data bus widths.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1.6",
+        "title": "Machine Language Instruction Format",
+        "description": "An introduction to how 8086 assembly instructions are encoded into binary machine language. This covers the general format of an instruction, including fields for the opcode, addressing mode (MOD-REG-R/M), and displacement. [3]",
+        "children": []
+      }
+    ]
+  }
+]

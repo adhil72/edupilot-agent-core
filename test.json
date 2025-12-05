@@ -1,0 +1,250 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - 8086 Microprocessor Architecture Diagram",
+        "totalResults": "49800",
+        "searchTerms": "8086 Microprocessor Architecture Diagram",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "1495a604df99f4160",
+        "searchType": "image",
+        "imgSize": "xlarge"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - 8086 Microprocessor Architecture Diagram",
+        "totalResults": "49800",
+        "searchTerms": "8086 Microprocessor Architecture Diagram",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "1495a604df99f4160",
+        "searchType": "image",
+        "imgSize": "xlarge"
+      }
+    ]
+  },
+  "context": {
+    "title": "Image search"
+  },
+  "searchInformation": {
+    "searchTime": 0.576677,
+    "formattedSearchTime": "0.58",
+    "totalResults": "49800",
+    "formattedTotalResults": "49,800"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "8086 ARCHITECTURE",
+      "htmlTitle": "\u003cb\u003e8086 ARCHITECTURE\u003c/b\u003e",
+      "link": "https://media.licdn.com/dms/image/v2/D5612AQGj7Z2wY00NlA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1700202633926?e=2147483647&v=beta&t=RGL78kxNfDByndVZaiH0vjHVZHtDLw_4RwaHp0z0eQw",
+      "displayLink": "www.linkedin.com",
+      "snippet": "1700202633926?e=2147483647&v= ...",
+      "htmlSnippet": "1700202633926?e=2147483647&amp;v= ...",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://www.linkedin.com/pulse/8086-architecture-vasan-%E3%83%B4%E3%82%A1%E3%82%B5%E3%83%B3-k-q4n6c",
+        "height": 720,
+        "width": 960,
+        "byteSize": 75774,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWr6vEcdYvj51-E8XVCjdLkXt5Wf5i_cLsM5XDfdBaG4_bDGkqNYR_g&s",
+        "thumbnailHeight": 111,
+        "thumbnailWidth": 148
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Execution Unit (EU)",
+      "htmlTitle": "Execution Unit (EU)",
+      "link": "https://scanftree.com/microprocessor/8086-architecture.GIF",
+      "displayLink": "lecturenotes.net",
+      "snippet": "Execution Unit (EU)",
+      "htmlSnippet": "Execution Unit (EU)",
+      "mime": "image/gif",
+      "fileFormat": "image/gif",
+      "image": {
+        "contextLink": "https://lecturenotes.net/courseview/execution-unit-eu-",
+        "height": 815,
+        "width": 878,
+        "byteSize": 24753,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1y54yJy1Ko981vFyq4eyL4dghA2VpQpf1lSaCBlzNEHHt9bY1z9GQbVM&s",
+        "thumbnailHeight": 136,
+        "thumbnailWidth": 146
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "8086 Microprocessor Architecture – Beginners Guide",
+      "htmlTitle": "\u003cb\u003e8086 Microprocessor Architecture\u003c/b\u003e – Beginners Guide",
+      "link": "https://microdigisoft.com/wp-content/uploads/2021/09/architecture-of-8086-microprocessor.png.webp",
+      "displayLink": "microdigisoft.com",
+      "snippet": "8086 Microprocessor Architecture – Beginners Guide",
+      "htmlSnippet": "\u003cb\u003e8086 Microprocessor Architecture\u003c/b\u003e – Beginners Guide",
+      "mime": "image/webp",
+      "fileFormat": "image/webp",
+      "image": {
+        "contextLink": "https://microdigisoft.com/8086-microprocessor-architecture/",
+        "height": 754,
+        "width": 644,
+        "byteSize": 43592,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHuDbjJqcfjCCpeTHSTPGA0V82L8YwnGhevOT8lHbABTsX3wBr9-qwlg&s",
+        "thumbnailHeight": 142,
+        "thumbnailWidth": 121
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "What is 8086 Microprocessor ? | 8086 Pin Diagram | 8086 architecture",
+      "htmlTitle": "What is \u003cb\u003e8086 Microprocessor\u003c/b\u003e ? | \u003cb\u003e8086\u003c/b\u003e Pin \u003cb\u003eDiagram\u003c/b\u003e | \u003cb\u003e8086 architecture\u003c/b\u003e",
+      "link": "https://techatronic.com/wp-content/uploads/2022/02/WhatsApp-Image-2021-12-02-at-10-1.png",
+      "displayLink": "techatronic.com",
+      "snippet": "What is 8086 Microprocessor ? | 8086 Pin Diagram | 8086 architecture",
+      "htmlSnippet": "What is \u003cb\u003e8086 Microprocessor\u003c/b\u003e ? | \u003cb\u003e8086\u003c/b\u003e Pin \u003cb\u003eDiagram\u003c/b\u003e | \u003cb\u003e8086 architecture\u003c/b\u003e",
+      "mime": "image/png",
+      "fileFormat": "image/png",
+      "image": {
+        "contextLink": "https://techatronic.com/what-is-8086-microprocessor-8086-pin-diagram-8086-architecture/",
+        "height": 800,
+        "width": 704,
+        "byteSize": 64751,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWIj6DLv1xgYEGW6g7J694C4PojzlqkxMkD0AY7YYF3f6RJGkjnhTYlQ&s",
+        "thumbnailHeight": 143,
+        "thumbnailWidth": 126
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "8086 Microprocessor Architecture | JunctionByte",
+      "htmlTitle": "\u003cb\u003e8086 Microprocessor Architecture\u003c/b\u003e | JunctionByte",
+      "link": "https://junctionbyte.com/wp-content/uploads/2024/11/8086-Microprocessor-Architecture-Detailed.jpg.webp",
+      "displayLink": "junctionbyte.com",
+      "snippet": "8086 Microprocessor Architecture | JunctionByte",
+      "htmlSnippet": "\u003cb\u003e8086 Microprocessor Architecture\u003c/b\u003e | JunctionByte",
+      "mime": "image/webp",
+      "fileFormat": "image/webp",
+      "image": {
+        "contextLink": "https://junctionbyte.com/8086-microprocessor-architecture/",
+        "height": 750,
+        "width": 1000,
+        "byteSize": 42494,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR16E0TpIimFvvEf1Wka8eyjFJrNMOOp8ODeAIzo6czU0IzC6fD3_7FHso&s",
+        "thumbnailHeight": 112,
+        "thumbnailWidth": 149
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Intel 8088/8086 microprocessor architecture",
+      "htmlTitle": "Intel 8088/\u003cb\u003e8086 microprocessor architecture\u003c/b\u003e",
+      "link": "https://i.pinimg.com/736x/41/b1/2f/41b12f8a0a8de45ffd053bc8a4dd007d.jpg",
+      "displayLink": "www.pinterest.com",
+      "snippet": "Intel 8088/8086 microprocessor architecture",
+      "htmlSnippet": "Intel 8088/\u003cb\u003e8086 microprocessor architecture\u003c/b\u003e",
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.pinterest.com/pin/300052393901910110/",
+        "height": 981,
+        "width": 736,
+        "byteSize": 63560,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWkw-mcHC0CH8ImgHGiCzQqxi7iHq1Wed_cOrlG8HJUSUEy_fP71yekA&s",
+        "thumbnailHeight": 149,
+        "thumbnailWidth": 112
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Architecture of Intel 8086",
+      "htmlTitle": "\u003cb\u003eArchitecture\u003c/b\u003e of Intel \u003cb\u003e8086\u003c/b\u003e",
+      "link": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb4KeRwILquwOpyYBfqAXtmAjxIwEDyTR_uLCQRf_w7-PtB_q52HfLCqE5wMooZI9HZ19N64ZD2cUtQDrmHLM_kiLlz1jZ307PBJDwTpiQqyc8C7640RK7nFJ1OItM2gWKnkx-bng93ej3/s1600/Screenshot_2017-09-29-21-48-19-135_cn.wps.moffice_eng.png",
+      "displayLink": "chipprogrammer.blogspot.com",
+      "snippet": "Architecture of Intel 8086",
+      "htmlSnippet": "\u003cb\u003eArchitecture\u003c/b\u003e of Intel \u003cb\u003e8086\u003c/b\u003e",
+      "mime": "image/png",
+      "fileFormat": "image/png",
+      "image": {
+        "contextLink": "https://chipprogrammer.blogspot.com/2017/09/architecture-of-intel-8086.html",
+        "height": 695,
+        "width": 1067,
+        "byteSize": 89715,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7xyWAcm_mQN_Ebs6PcXNAnshvfnCv_Y4Ef5vEeGV3uPoMq3_qNIDNfBo&s",
+        "thumbnailHeight": 98,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Architecture of 8086 Microprocessor",
+      "htmlTitle": "\u003cb\u003eArchitecture\u003c/b\u003e of \u003cb\u003e8086 Microprocessor\u003c/b\u003e",
+      "link": "https://www.includehelp.com/embedded-system/Images/architecture-of-8086-microprocessor.jpg",
+      "displayLink": "www.includehelp.com",
+      "snippet": "Architecture of 8086 Microprocessor",
+      "htmlSnippet": "\u003cb\u003eArchitecture\u003c/b\u003e of \u003cb\u003e8086 Microprocessor\u003c/b\u003e",
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.includehelp.com/embedded-system/architecture-of-8086-microprocessor.aspx",
+        "height": 754,
+        "width": 644,
+        "byteSize": 416462,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQIwDp937QGTPqSfXW--OSL6HoZX1hRTRTRrOwF5a44uJyP7xeGt0sqQ&s",
+        "thumbnailHeight": 142,
+        "thumbnailWidth": 121
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Know Assembly Language Programming of 8086",
+      "htmlTitle": "Know Assembly Language Programming of \u003cb\u003e8086\u003c/b\u003e",
+      "link": "https://www.elprocus.com/wp-content/uploads/2014/11/8086.png",
+      "displayLink": "www.elprocus.com",
+      "snippet": "Know Assembly Language Programming of 8086",
+      "htmlSnippet": "Know Assembly Language Programming of \u003cb\u003e8086\u003c/b\u003e",
+      "mime": "image/png",
+      "fileFormat": "image/png",
+      "image": {
+        "contextLink": "https://www.elprocus.com/8086-assembly-language-programs-explanation/",
+        "height": 574,
+        "width": 923,
+        "byteSize": 293287,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw-ZTJMcVm2ryMgkNT2n_A6gmO1cwOxyqGXu-eyuvtkte4ml5r-Xyt3w&s",
+        "thumbnailHeight": 91,
+        "thumbnailWidth": 147
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "The Intel 8086 processor's registers: from chip to transistors",
+      "htmlTitle": "The Intel \u003cb\u003e8086\u003c/b\u003e processor&#39;s registers: from chip to transistors",
+      "link": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sITbAHL0kSPOIddzeLV3cERHvJEEeepPUatE_UVSN--eHV3qM088rreXSAfRT5bSecst9gtwnFCjMJKWpSPs_csLS_mlsgDpOD1jpAuXv7aM7Sbx0cH7HF0GSa5w_pp_wmQNc=w1200-h630-p-k-no-nu",
+      "displayLink": "www.righto.com",
+      "snippet": "The Intel 8086 processor's registers: from chip to transistors",
+      "htmlSnippet": "The Intel \u003cb\u003e8086\u003c/b\u003e processor&#39;s registers: from chip to transistors",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "http://www.righto.com/2020/07/the-intel-8086-processors-registers.html",
+        "height": 630,
+        "width": 1200,
+        "byteSize": 263010,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl93r9mVNp4kLl3NmiE346H15a66ZfasHr0XX3hfhcN2U2QzKx5Y3hgQ&s",
+        "thumbnailHeight": 79,
+        "thumbnailWidth": 150
+      }
+    }
+  ]
+}
